@@ -40,7 +40,7 @@ flowchart LR
 | [luminary099.resc](scripts/luminary099.resc) | Boots Apollo 11 `Luminary099.bin` on the Block II AGC platform |
 | [validation.resc](scripts/validation.resc) | Boots VirtualAGC `Validation.bin` on the Block II AGC platform |
 | [tests/](tests/) | Assembly unit tests (`tests/asm/`) and 4 Robot Framework test suites (`unit_isa.robot`, `validation.robot`, `luminary_dsky.robot`, `seu_restart.robot`) |
-| [ci.yml](.github/workflows/ci.yml) | GitHub Actions workflow using `antmicro/renode-test-action@v4` |
+| [ci.yml](.github/workflows/ci.yml) | GitHub Actions workflow using `antmicro/renode-test-action@v6` |
 
 ---
 

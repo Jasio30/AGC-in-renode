@@ -6,9 +6,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: antmicro/renode-test-action@v4
+      - uses: antmicro/renode-test-action@v6
         with:
           renode-revision: 'master'
           tests-to-run: 'tests/*.robot'
           artifacts-path: 'test-artifacts'
-          gather-execution-metrics: 'yes'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: renode-test-reports
+          path: test-artifacts
+          if-no-files-found: ignore
