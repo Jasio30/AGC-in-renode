@@ -1,0 +1,8 @@
+:name: Block II AGC Base Platform
+
+using sysbus
+mach create "agc"
+
+include $ORIGIN/../src/Peripherals/AGCChannelBus.cs $ORIGIN/../src/Peripherals/DSKY.cs $ORIGIN/../src/CPU/Block2AGC.cs $ORIGIN/../src/CPU/Block2AGCMemory.cs $ORIGIN/../src/CPU/Block2AGCOpcodes.cs
+
+machine LoadPlatformDescription $ORIGIN/../platforms/agc_block2.repl

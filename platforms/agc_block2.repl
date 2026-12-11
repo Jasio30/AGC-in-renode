@@ -1,0 +1,17 @@
+ram: Memory.MappedMemory @ sysbus 0x00000
+    size: 0x1000
+
+rom: Memory.MappedMemory @ sysbus 0x10000
+    size: 0x12000
+
+channels: Miscellaneous.AGCChannelBus @ sysbus
+
+cpu: CPU.Block2AGC @ sysbus
+    cpuType: "agc-block2"
+    channelBus: channels
+    ramBase: 0x00000
+    romBase: 0x10000
+
+dsky: Miscellaneous.DSKY @ sysbus
+    channelBus: channels
+    KeyruptIRQ -> cpu@5

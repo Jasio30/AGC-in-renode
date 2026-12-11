@@ -1,0 +1,4 @@
+:name: Block II AGC - Apollo 11 Lunar Module (Luminary 099)
+
+include $ORIGIN/agc.resc
+sysbus.cpu LoadCoreRope $ORIGIN/../roms/Luminary099.bin

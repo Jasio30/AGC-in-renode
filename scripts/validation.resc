@@ -1,0 +1,4 @@
+:name: Block II AGC - VirtualAGC Validation Suite
+
+include $ORIGIN/agc.resc
+sysbus.cpu LoadCoreRope $ORIGIN/../roms/Validation.bin

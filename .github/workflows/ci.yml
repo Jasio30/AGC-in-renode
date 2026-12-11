@@ -1,0 +1,14 @@
+name: AGC Renode Tests
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: antmicro/renode-test-action@v4
+        with:
+          renode-revision: 'master'
+          tests-to-run: 'tests/*.robot'
+          artifacts-path: 'test-artifacts'
+          gather-execution-metrics: 'yes'

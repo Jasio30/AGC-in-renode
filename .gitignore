@@ -1,0 +1,11 @@
+test-artifacts/
+logs/
+*.lst
+*.symtab
+*.html
+output.xml
+log.html
+report.html
+robot_output.xml
+*.swp
+*~
